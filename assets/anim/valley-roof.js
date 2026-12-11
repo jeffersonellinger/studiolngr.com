@@ -1,4 +1,4 @@
-/* Valley Butte House: roof edge transforms and the ruled surfaces they drive.
+/* Valley House: roof edge transforms and the ruled surfaces they drive.
    Geometry from the project's Rhino roof model (Campbell_Roof_JE.3dm, layer A-RoofLines_NEW, April 2011),
    in feet. Each L has a diagonal ridge beam from its outer corner to its inner corner. Rulings run across
    each arm, straight, from the outer edge to the inner edge or to the ridge beam, which turns them 90 degrees.
@@ -193,6 +193,6 @@
     frame(performance.now());
   }
 
-  function init() { document.querySelectorAll('canvas[data-anim="valleybutte-roof"]').forEach(setup); }
+  function init() { document.querySelectorAll('canvas[data-anim="valley-roof"]').forEach(setup); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
